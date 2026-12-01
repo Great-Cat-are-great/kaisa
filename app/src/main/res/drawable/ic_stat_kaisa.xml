@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 状态栏通知图标：单色钥匙，避免沿用系统下载箭头 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M9,4.6 a4.4,4.4 0 1,0 0,8.8 a4.4,4.4 0 1,0 0,-8.8" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.0,12.2 h2.2 v8.6 h-2.2 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.2,15.6 h3.6 v2.1 h-3.6 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.2,19.0 h2.9 v2.1 h-2.9 z" />
+</vector>
