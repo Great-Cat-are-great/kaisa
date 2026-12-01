@@ -1,0 +1,30 @@
+# 构建产物
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 本地环境与密钥（禁止入库）
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+keystore/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+captures/
+.navigation/
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+*.hprof
